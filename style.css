@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+header {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0px;
+}
+
+.logo {
+    color: #192252;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+li a {
+    text-decoration: none;
+    color: black;
+}
+.hgjbjkgjk {
+    display: flex;
+    padding: 100px ;
+}
+.kkvkvfkf {
+    background-color: #F5333F;
+    border: none;
+    color: white;
+    width: 100px;
+height: 33px;
+border-radius: 5px;
+ 
+}
+.tjghfj {
+    width: 746.9999389648444px;
+height: 400px;
+}
+.gyhhgj {
+    width: 1220px;
+height: 156.9499969482422px;
+opacity: 1;
+padding-top: 40px;
+padding-right: 60px;
+padding-bottom: 40px;
+padding-left: 60px;
+gap: 136px;
+border-top-width: 1px;
+
+}
+.ufuiyut{
+    display: flex;
+    background-color: black;
+    width: 90%;
+    height: 300px;
+    border-radius: 30px;
+}
+.fudid {
+    padding:70px ;
+    color: white;
+    font-size: 30px;
+}
+.hjhjhjh {
+   display: flex;
+   padding: 50px;
+}
+.jhdfjf {
+    width: 842px;
+   height: 515px;
+
+}
+.djjdjdjeke {
+    width: 600px;
+    height: 400px;
+}
+.ufujiyut{
+    display: flex;
+    background-color: black;
+    width: 90%;
+    height: 500px;
+    border-radius: 30px;
+}
+.mdmffkmdfdkdf {
+    display: flex;
+}
+.ufujliyut{
+    display: flex;
+    background-color: black;
+    width: 90%;
+    height: 500px;
+    border-radius: 30px;
+}
+@media (max-width :640px) {
+    ul,li,a {
+        display: none;
+    }
+    .hgjbjkgjk {
+   flex-direction: column;
+    }
+    .tjghfj {
+        width: 300.9999389648444px;
+height: 200px;
+    }
+    .gyhhgj {
+         width: 320px;
+height: 120px;
+    }
+    .ufuiyut{
+    display: flex;
+    background-color: black;
+    width: 100%;
+    height: 200px;
+    border-radius: 30px;
+} 
+.fudid {
+    font-size: 19px;
+}
+.hjhjhjh {
+    flex-direction: column;
+}
+.jhdfjf {
+   width: 500px;
+   height: 500px ;
+}
+}
